@@ -1,0 +1,17 @@
+.cor_fundo{
+    background-color: rgb(160, 160, 226);
+    font-family: "Montserrat", sans-serif;
+}
+
+.foto{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.insta{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
